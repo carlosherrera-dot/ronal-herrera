@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> VENEZUELA</title>
+    <link rel="icon" type="imagenes/logo.jpg" href="imagenes/logo.jpg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    
+
+    <style>
+        body {
+            background-image: url('imagenes/fondo.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .hero {
+            color: rgb(253, 249, 249);
+            text-align: center;
+            padding: 30px;
+        }
+
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: none;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 15px;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        .productos {
+            padding: 40px 0;
+        }
+       .contenedor {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+        }
+
+        .contenedor img {
+            width: 300px;
+            height: auto;
+        }
+
+        .texto {
+            flex: 1;
+        }
+
+    
+    </style>
+</head>
+
+<body>
+    <!-- Encabezado -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="display-4 fw-bold">VENEZUELA</h1>
+            <a href="contacto.html" class="btn btn-outline-danger mt-2">📬 Contáctanos</a>
+             <a href="index.html" class="btn btn-outline-danger mt-2">📬 Información</a>
+        </div>
+    </section>
+
+    <!-- Tarjetas centradas -->
+    <div class="container productos">
+        <div class="row justify-content-center text-center">
+            <!-- Depool -->
+            <div class="col-md-3">
+                <div class="card">
+                    <img src="imagenes/roa.jpg" class="card-img-top" alt="Depool">
+                    <div class="card-body">
+                        <h5 class="card-title"> ROA</h5>
+                        <a href="imagenes/depool.jpg" class="btn btn-primary">next</a>
+                    </div>
+                </div>
+            </div>
+</body>
+</html>
